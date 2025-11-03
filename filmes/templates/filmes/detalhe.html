@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>{{ filme.titulo }}</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<div class="container py-4">
+	<h1>{{ filme.titulo }}</h1>
+	<ul class="list-group mb-3">
+		<li class="list-group-item"><b>Diretor:</b> {{ filme.diretor }}</li>
+		<li class="list-group-item"><b>Ano:</b> {{ filme.ano }}</li>
+		<li class="list-group-item"><b>Gênero:</b> {{ filme.genero }}</li>
+		<li class="list-group-item"><b>Sinopse:</b> {{ filme.sinopse }}</li>
+	</ul>
+	<a href="{% url 'listar' %}" class="btn btn-secondary">Voltar</a>
+	<a href="{% url 'editar' filme.pk %}" class="btn btn-primary">Editar</a>
+	<a href="{% url 'deletar' filme.pk %}" class="btn btn-danger">Deletar</a>
+</div>
+</body>
+</html>
